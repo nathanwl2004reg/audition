@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Audition">
+  <defs>
+    <linearGradient id="mark" x1="8" y1="64" x2="63" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DE7246"/>
+      <stop offset="1" stop-color="#FAA05C"/>
+    </linearGradient>
+  </defs>
+  <rect width="72" height="72" rx="17" fill="#121824"/>
+  <path d="M15 52 30.6 18.8c1.9-4 7.6-4 9.5 0L56 52h-9.2l-4.1-9H27.4l-4.1 9H15Zm15.7-16.1h8.8l-4.4-10-4.4 10Z" fill="url(#mark)"/>
+  <path d="M37.9 28.7v17.8l13-8.9-13-8.9Z" fill="#121824"/>
+</svg>
